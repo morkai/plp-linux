@@ -36,6 +36,7 @@ CONFIG.apps.forEach(app =>
   }
 
   const frame = document.createElement('iframe');
+  frame.allow = 'loopback-network; local-network; local-network-access';
   frame.dataset.app = app;
   frame.classList.add('off');
 

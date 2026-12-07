@@ -55,5 +55,17 @@
     "*.walkner.pl",
     "http://localhost",
     "https://localhost"
+  ],
+  "LocalNetworkAccessAllowedForUrls": [
+    "[*.]wmes.pl",
+    "[*.]walkner.pl"
+  ],
+  "LoopbackNetworkAllowedForUrls": [
+    "[*.]wmes.pl",
+    "[*.]walkner.pl"
+  ],
+  "LocalNetworkAllowedForUrls": [
+    "[*.]wmes.pl",
+    "[*.]walkner.pl"
   ]
 }
